@@ -14,7 +14,7 @@ The structure of the guide is the following, and you should follow it with the o
 2. [The Linux File System](https://github.com/ece-uth-embedded-systems-lab/linaro-on-zedboard/wiki/The-Linux-File-System)
 3. <todo>
 
-## The setup
+## The Lab setup
 The lab is based on [Zedboard™ with Zynq®-7000 All Programmable SoC](http://zedboard.org/product/zedboard) and specificaly on [this kit](http://zedboard.org/sites/default/files/product_briefs/PB-AES-Z7EV-7Z020_G-v12.pdf).
 
 For the guide you will need at least these components:
