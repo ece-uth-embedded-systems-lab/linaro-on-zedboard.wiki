@@ -136,7 +136,7 @@ Once you have deleted the existing partitions, you can create the new partitions
 
 Use the commands in the following terminal display to create these two partitions.
 
-*Note:* The system will set any prompt you leave blank to the default value.
+**Note:** The system will set any prompt you leave blank to the default value.
 
     Command (m for help): n
     Partition type
@@ -208,8 +208,3 @@ The final step to partitioning your SD card is creating the file systems. Format
     Writing superblocks and filesystem accounting information: done
 
 Ths SD card should be ready for the Linux file system once you have correctly formatted the partitions.
-
-
-## The Linux File System
-
-## Building the Linux Kernel
