@@ -5,14 +5,14 @@ Welcome to the linaro-on-zedboard wiki!
 The current guide is heavily based on [the one that Digilent® provides](https://reference.digilentinc.com/_media/zedboard_gswel_guide.pdf), but with some minor alterations. Some of them are:
 * The use of a newer Linaro release
 * Linux kernel compilation with drivers for USB webcams
-* etc <todo>
+* etc **todo**
 
 The structure of the guide is the following, and you should follow it with the order shown:
 
 0. [Home](https://github.com/ece-uth-embedded-systems-lab/linaro-on-zedboard/wiki)
 1. [Formatting the SD card](https://github.com/ece-uth-embedded-systems-lab/linaro-on-zedboard/wiki/Formatting-the-SD-Card)
 2. [The Linux File System](https://github.com/ece-uth-embedded-systems-lab/linaro-on-zedboard/wiki/The-Linux-File-System)
-3. <todo>
+3. **todo**
 
 ## The Lab setup
 The lab is based on [Zedboard™ with Zynq®-7000 All Programmable SoC](http://zedboard.org/product/zedboard) and specificaly on [this kit](http://zedboard.org/sites/default/files/product_briefs/PB-AES-Z7EV-7Z020_G-v12.pdf).
