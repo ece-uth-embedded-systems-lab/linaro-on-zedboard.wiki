@@ -23,14 +23,17 @@ Clone the linux kernel in your machine from its github repository:
     # e.g. export CROSS_COMPILE=/opt/CodeSourcery/Sourcery_G++_Lite/bin/arm-xilinxa9-linux-gnueabi-
     make zynq_xcomm_adv7511_defconfig
 
-The command, `make ARCH=arm zynq_xcomm_adv7511_defconfig`, will configure the kernel to work
-properly with the hardware on your board. To view or alter this default configuration run the
-following command.
+The command, `make ARCH=arm zynq_xcomm_adv7511_defconfig`, will configure the kernel to work properly with the hardware on your board. To view or alter this default configuration run the following command.
 
 
     make ARCH=arm menuconfig
 
-The make ARCH=arm menuconfig command will open up a graphical interface for modifying
-the kernel. You must install the library “ncurses” on your system to successfully use
-menuconfig. Many operators commonly use this interface for selecting drivers built into the
-kernel and those built as loadable modules. Do not modify any of these settings right now.
+The make ARCH=arm menuconfig command will open up a graphical interface for modifying the kernel. You must install the library “ncurses” on your system to successfully use menuconfig. Many operators commonly use this interface for selecting drivers built into the kernel and those built as loadable modules. Do not modify any of these settings right now.
+
+
+### Step 4
+Run the following command to build the kernel:
+
+    make ARCH=arm
+
+If the build completes without errors, you will find the built kernel image (a single binary file named “zImage”) at linux/arch/arm/boot/zImage. Copy this file to the FAT partition of the SD Card.
