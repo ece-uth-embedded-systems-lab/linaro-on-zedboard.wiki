@@ -22,7 +22,7 @@ Clone the linux kernel in your machine from its github repository:
 
     export ARCH=arm
     export CROSS_COMPILE=/path/to/your/arm/cross-compiler
-    # e.g. export CROSS_COMPILE=/opt/CodeSourcery/Sourcery_G++_Lite/bin/arm-xilinxa9-linux-gnueabi-
+    # e.g. export CROSS_COMPILE=/opt/CodeSourcery/Sourcery_G++_Lite/bin/arm-xilinx-linux-gnueabi-
     make zynq_xcomm_adv7511_defconfig
 
 The command, `make ARCH=arm zynq_xcomm_adv7511_defconfig`, will configure the kernel to work properly with the hardware on your board. To view or alter this default configuration run the following command.
