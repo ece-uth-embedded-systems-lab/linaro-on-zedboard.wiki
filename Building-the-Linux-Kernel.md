@@ -30,7 +30,17 @@ The command, `make ARCH=arm zynq_xcomm_adv7511_defconfig`, will configure the ke
 
     make ARCH=arm menuconfig
 
-The make ARCH=arm menuconfig command will open up a graphical interface for modifying the kernel. You must install the library “ncurses” on your system to successfully use menuconfig. Many operators commonly use this interface for selecting drivers built into the kernel and those built as loadable modules. Do not modify any of these settings right now.
+The make `ARCH=arm menuconfig` command will open up a graphical interface for modifying the kernel. You must install the library *ncurses* on your system to successfully use menuconfig. Many operators commonly use this interface for selecting drivers built into the kernel and those built as loadable modules. Do not modify any of these settings right now.
+
+#### Webcam support
+
+After you execute make `ARCH=arm menuconfig`, follow the below path:
+
+- Device Drivers <kbd>Enter</kbd>
+    - [*] Multimedia support <kbd>y</kbd>
+        - [y] Media USB Adapters <kbd>y</kbd>
+            - <*> USB Video Class (UVC) <kbd>y</kbd>
+                - [*] UVC input events device support
 
 
 ### Step 4
